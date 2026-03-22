@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Shell Carmarthen",
+    "brand": "Shell",
+    "petrol": 139.9,
+    "diesel": 147.9,
+    "lat": 51.856,
+    "lng": -4.305
+  },
+  {
+    "name": "BP Carmarthen East",
+    "brand": "BP",
+    "petrol": 140.5,
+    "diesel": 148.4,
+    "lat": 51.860,
+    "lng": -4.290
+  },
+  {
+    "name": "Texaco A40",
+    "brand": "Texaco",
+    "petrol": 141.2,
+    "diesel": 149.1,
+    "lat": 51.848,
+    "lng": -4.320
+  },
+  {
+    "name": "Esso Cross Hands",
+    "brand": "Esso",
+    "petrol": 140.1,
+    "diesel": 148.0,
+    "lat": 51.793,
+    "lng": -4.087
+  }
+]
